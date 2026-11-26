@@ -7,7 +7,12 @@ An ESP32-based RFID access control system that uses an RC522 reader to authentic
 
 The code for this project:
 
-///
+```cpp
+#include <SPI.h>
+#include <MFRC522.h>
+#include <ESP32Servo.h>
+
+//
 #include <SPI.h>
 #include <MFRC522.h>
 #include <ESP32Servo.h>
